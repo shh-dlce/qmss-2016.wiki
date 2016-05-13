@@ -1,0 +1,28 @@
+Here are some of the topics the tutors can offer offer in the Hour of Power sessions.  
+If you are interested in any of these please put your name here underneath the topics, and feel free to suggest more topics as well.  
+
+**Databases** (Simon, Robert)  
+  
+
+**Integrating genetic analyses** (Chiara)  
+  
+
+**Random forests/Causal graph inference** (Sean)  
+
+
+**Research questions** (Fiona, Heidi, Simon)  
+
+
+**Data visualisation** (Fiona, Adam, Simon)  
+
+
+**Data collection and coding** (Heidi, Fiona)  
+
+
+**Programming in R or Python** (Adam, Simon)  
+
+
+**Pattern detection/Meta-analysis** (Damian)  
+
+
+**Phylogenetics** (Simon, Fiona, Annemarie)
