@@ -4,7 +4,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 
-**Databases and Database Design** (Simon, Robert)  
+**Databases and Database Design** (Simon, Robert)  MONDAY
 Anne-Maria, Josh, Francesca, Carmen, Aiyana 
 
   
@@ -12,29 +12,29 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana
 **Integrating genetic analyses** (Chiara)  
   
 
-**Random forests/Causal graph inference** (Sean)  
+**Random forests/Causal graph inference** (Sean)  SUNDAY
 Haim, Carl, Aiyana
 
-**Research questions** (Fiona, Heidi, Simon)  
+**Research questions** (Fiona, Heidi, Simon)  SUNDAY
 Haim, Irene, Francesca  
 
 
 **Data visualisation** (Fiona, Adam, Simon)  
 
-**Editing glottolog data on GitHub** (Robert)  
+**Editing glottolog data on GitHub** (Robert)  MONDAY
 Anne-Maria, Rikker, Martine
 
 **Data collection and coding** (Heidi, Fiona) 
 Irene, Carmen 
 
 
-**Programming in R or Python** (Adam, Simon)  
+**Programming in R or Python** (Adam, Simon)  SUNDAY
 Josh, Carl, Aiyana(Python)
 
-**Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
+**Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  SUNDAY
 Irene, Tiago
 
-**Phylogenetics** (Simon, Fiona, Annemarie)
+**Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
 Francesca, Carmen, Tiago, Aiyana
 
 **Neighbor-Net Networks** (Simon)
