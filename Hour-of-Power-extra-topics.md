@@ -16,7 +16,7 @@ Anne-Maria
 Haim
 
 **Research questions** (Fiona, Heidi, Simon)  
-Haim  
+Haim, Irene  
 
 
 **Data visualisation** (Fiona, Adam, Simon)  
@@ -24,14 +24,15 @@ Haim
 **Editing glottolog data on GitHub** (Robert)  
 Anne-Maria, Rikker, Martine
 
-**Data collection and coding** (Heidi, Fiona)  
+**Data collection and coding** (Heidi, Fiona) 
+Irene 
 
 
 **Programming in R or Python** (Adam, Simon)  
 
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
-
+Irene
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
 
