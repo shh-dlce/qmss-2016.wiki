@@ -17,6 +17,11 @@
 
 * [SQL Zoo](http://sqlzoo.net/wiki/SQLZOO:SELECT_basics) - A good SQL tutorial.
 
+## Phylogenetics:
+
+* [Phylometh](www.phylometh.org) -- an online phylogenetics course by Brian O'Meara.
+* [R-sig-phylo](https://www.mail-archive.com/r-sig-phylo@r-project.org/) -- this is a mailing list for the R phylogenetics community. If you have question, you can ask. And the archives is full of really useful information and discussion.
+
 ## BEAST 2:
 
 * [BEAST 2 Webpage](http://beast2.org)
