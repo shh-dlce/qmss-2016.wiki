@@ -32,12 +32,13 @@ Irene, Carmen
 Josh, Carl
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
-Irene
+Irene, Tiago
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
-Francesca, Carmen
+Francesca, Carmen, Tiago
 
 **Neighbor-Net Networks** (Simon)
+Tiago
 
 **GeoJSON and map visualisation** (Robert)
 Josh, Francesca
