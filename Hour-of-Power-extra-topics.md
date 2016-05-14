@@ -30,3 +30,5 @@ Anne-Maria, Rikker, Martine
 **Phylogenetics** (Simon, Fiona, Annemarie)
 
 **Neighbor-Net Networks** (Simon)
+
+**GeoJSON and map visualisation** (Robert)
