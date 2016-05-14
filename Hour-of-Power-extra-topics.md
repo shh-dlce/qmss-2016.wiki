@@ -13,7 +13,7 @@ Anne-Maria, Josh, Francesca
   
 
 **Random forests/Causal graph inference** (Sean)  
-Haim
+Haim, Carl
 
 **Research questions** (Fiona, Heidi, Simon)  
 Haim, Irene, Francesca  
@@ -29,7 +29,7 @@ Irene
 
 
 **Programming in R or Python** (Adam, Simon)  
-Josh
+Josh, Carl
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
 Irene
