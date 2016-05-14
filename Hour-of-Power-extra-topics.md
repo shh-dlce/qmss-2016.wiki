@@ -16,7 +16,7 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt
 Haim, Carl, Aiyana
 
 **Research questions** (Fiona, Heidi, Simon)  SUNDAY
-Haim, Irene, Francesca, Matt
+Haim, Irene, Francesca, Matt, Eleanor
 
 
 **Data visualisation** (Fiona, Adam, Simon) 
