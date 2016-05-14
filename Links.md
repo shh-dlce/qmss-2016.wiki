@@ -4,4 +4,6 @@
 
 [UNIX command line introductory tutorial] (http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)  
 
-[UNIX Cheat Sheet for commands] (http://learntocodewith.me/command-line/unix-command-cheat-sheet/)
+[UNIX Cheat Sheet for commands] (http://learntocodewith.me/command-line/unix-command-cheat-sheet/)  
+
+[Command line crash course] (http://cli.learncodethehardway.org/book/) - slightly more intensive 
