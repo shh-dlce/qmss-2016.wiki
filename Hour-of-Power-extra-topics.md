@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  MONDAY
-Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica 
+Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt
 
   
 
@@ -16,7 +16,7 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica
 Haim, Carl, Aiyana
 
 **Research questions** (Fiona, Heidi, Simon)  SUNDAY
-Haim, Irene, Francesca  
+Haim, Irene, Francesca, Matt
 
 
 **Data visualisation** (Fiona, Adam, Simon)  
@@ -25,7 +25,7 @@ Haim, Irene, Francesca
 Anne-Maria, Rikker, Martine
 
 **Data collection and coding** (Heidi, Fiona) 
-Irene, Carmen 
+Irene, Carmen, Matt
 
 
 **Programming in R or Python** (Adam, Simon)  SUNDAY
@@ -35,10 +35,10 @@ Josh, Carl, Aiyana(Python)
 Irene, Tiago, Jessica
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt
 
 **Neighbor-Net Networks** (Simon)
-Tiago, Haim
+Tiago, Haim, Matt
 
 **GeoJSON and map visualisation** (Robert)
-Josh, Francesca
+Josh, Francesca, Matt
