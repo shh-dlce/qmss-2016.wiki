@@ -15,8 +15,8 @@ If you are interested in any of these please put your name here underneath the t
 
 **Data visualisation** (Fiona, Adam, Simon)  
 
-** Editing glottolog data on GitHub (Robert)
-
+**Editing glottolog data on GitHub** (Robert)  
+Anne-Maria
 
 **Data collection and coding** (Heidi, Fiona)  
 
