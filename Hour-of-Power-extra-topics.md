@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria  
+Anne-Maria, Josh  
 
   
 
@@ -29,7 +29,7 @@ Irene
 
 
 **Programming in R or Python** (Adam, Simon)  
-
+Josh
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
 Irene
@@ -39,3 +39,4 @@ Irene
 **Neighbor-Net Networks** (Simon)
 
 **GeoJSON and map visualisation** (Robert)
+Josh
