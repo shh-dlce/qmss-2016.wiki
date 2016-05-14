@@ -4,19 +4,22 @@ If you are interested in any of these please put your name here underneath the t
 
 **SUNDAY**  
 
-**Random forests/Causal graph inference** (Sean)  SUNDAY  
+**Random forests/Causal graph inference** (Sean)   
 Haim, Carl, Aiyana  
 
-**Research questions** (Fiona, Heidi, Simon)  SUNDAY  
+**Research questions** (Fiona, Heidi, Simon)   
 Haim, Irene, Francesca, Matt, Eleanor  
 
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
 
+**Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)   
+Irene, Tiago, Jessica, Jayden, Eleanor, Adriano
 
 
 ***
 **MONDAY**  
+
 **Databases and Database Design** (Simon, Robert)  
 Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano  
 
@@ -38,9 +41,6 @@ Irene, Carmen, Matt, Eleanor
 
 
 
-**Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  SUNDAY  
-
-Irene, Tiago, Jessica, Jayden, Eleanor, Adriano
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY  
 
