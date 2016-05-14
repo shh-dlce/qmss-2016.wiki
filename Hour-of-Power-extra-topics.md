@@ -14,7 +14,10 @@ Haim, Irene, Francesca, Matt, Eleanor
 Josh, Carl, Aiyana(Python), Eleanor
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)   
-Irene, Tiago, Jessica, Jayden, Eleanor, Adriano
+Irene, Tiago, Jessica, Jayden, Eleanor, Adriano  
+
+**GeoJSON and map visualisation** (Robert)  
+Josh, Francesca, Matt, Jayden
 
 
 ***
