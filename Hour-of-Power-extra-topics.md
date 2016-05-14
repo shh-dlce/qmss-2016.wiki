@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  MONDAY
-Anne-Maria, Josh, Francesca, Carmen, Aiyana 
+Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica 
 
   
 
@@ -32,10 +32,10 @@ Irene, Carmen
 Josh, Carl, Aiyana(Python)
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  SUNDAY
-Irene, Tiago
+Irene, Tiago, Jessica
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
-Francesca, Carmen, Tiago, Aiyana, Haim
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica
 
 **Neighbor-Net Networks** (Simon)
 Tiago, Haim
