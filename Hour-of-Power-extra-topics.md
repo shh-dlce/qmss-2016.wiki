@@ -33,13 +33,13 @@ Irene, Carmen, Matt
 Josh, Carl, Aiyana(Python)
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  SUNDAY
-Irene, Tiago, Jessica
+Irene, Tiago, Jessica, Jayden
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt
 
 **Neighbor-Net Networks** (Simon)
-Tiago, Haim, Matt
+Tiago, Haim, Matt, Jayden
 
 **GeoJSON and map visualisation** (Robert)
-Josh, Francesca, Matt
+Josh, Francesca, Matt, Jayden
