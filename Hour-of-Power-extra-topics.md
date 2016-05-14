@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca  
+Anne-Maria, Josh, Francesca, Carmen  
 
   
 
@@ -25,7 +25,7 @@ Haim, Irene, Francesca
 Anne-Maria, Rikker, Martine
 
 **Data collection and coding** (Heidi, Fiona) 
-Irene 
+Irene, Carmen 
 
 
 **Programming in R or Python** (Adam, Simon)  
@@ -35,7 +35,7 @@ Josh, Carl
 Irene
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
-Francesca
+Francesca, Carmen
 
 **Neighbor-Net Networks** (Simon)
 
