@@ -5,6 +5,8 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  
+Anne-Maria  
+
   
 
 **Integrating genetic analyses** (Chiara)  
