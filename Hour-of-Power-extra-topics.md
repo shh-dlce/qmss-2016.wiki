@@ -29,33 +29,25 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano
 **Integrating genetic analyses** (Chiara)    
  Jayden
 
+**Data visualisation** (Adam, Simon)  
+Matt, Eleanor  
+
 **Editing glottolog data on GitHub** (Robert)   
 Anne-Maria, Rikker, Martine
 
-***  
-TUESDAY  
+**Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
+   
 
-**Data visualisation** (Fiona, Adam, Simon)  
- Matt, Eleanor
+***  
+**TUESDAY**
 
 **Data collection and coding** (Heidi, Fiona)  
-
 Irene, Carmen, Matt, Eleanor
 
-
-
-
-**Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY  
-
+**Phylogenetic topics** (Simon, Fiona, Annemarie)  
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano
 
-**Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona) MONDAY  
-
-
 **Neighbor-Net Networks** (Simon)  
-
 Tiago, Haim, Matt, Jayden, Carl, Eleanor
 
-**GeoJSON and map visualisation** (Robert)  
 
-Josh, Francesca, Matt, Jayden
