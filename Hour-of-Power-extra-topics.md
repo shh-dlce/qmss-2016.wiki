@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen  
+Anne-Maria, Josh, Francesca, Carmen, Aiyana 
 
   
 
@@ -13,7 +13,7 @@ Anne-Maria, Josh, Francesca, Carmen
   
 
 **Random forests/Causal graph inference** (Sean)  
-Haim, Carl
+Haim, Carl, Aiyana
 
 **Research questions** (Fiona, Heidi, Simon)  
 Haim, Irene, Francesca  
@@ -29,13 +29,13 @@ Irene, Carmen
 
 
 **Programming in R or Python** (Adam, Simon)  
-Josh, Carl
+Josh, Carl, Aiyana(Python)
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
 Irene, Tiago
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
-Francesca, Carmen, Tiago
+Francesca, Carmen, Tiago, Aiyana
 
 **Neighbor-Net Networks** (Simon)
 Tiago
