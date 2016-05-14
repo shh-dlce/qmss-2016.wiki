@@ -19,7 +19,8 @@ Haim, Carl, Aiyana
 Haim, Irene, Francesca, Matt
 
 
-**Data visualisation** (Fiona, Adam, Simon)  
+**Data visualisation** (Fiona, Adam, Simon) 
+Matt 
 
 **Editing glottolog data on GitHub** (Robert)  MONDAY
 Anne-Maria, Rikker, Martine
