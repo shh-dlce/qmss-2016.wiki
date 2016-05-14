@@ -6,11 +6,13 @@
 
 * [UNIX command line introductory tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/unix1.html)  
 * [UNIX Cheat Sheet for commands](http://learntocodewith.me/command-line/unix-command-cheat-sheet/)  
+* [Software Carpentry command line tutorial](https://swcarpentry.github.io/shell-novice/)
 * [Command line crash course](http://cli.learncodethehardway.org/book/) - slightly more intensive 
 
 ## Git/Github Desktop:
 
 * [Learn Git in 15 minutes](https://try.github.io/levels/1/challenges/1)
+* [Version Control with git](https://swcarpentry.github.io/git-novice/)
 * [Github Desktop Getting Started Guide](https://help.github.com/desktop/guides/getting-started/)
 
 ## SQL:
