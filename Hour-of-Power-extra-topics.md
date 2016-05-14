@@ -20,13 +20,13 @@ Haim, Irene, Francesca, Matt, Eleanor
 
 
 **Data visualisation** (Fiona, Adam, Simon) 
-Matt 
+Matt, Eleanor
 
 **Editing glottolog data on GitHub** (Robert)  MONDAY
 Anne-Maria, Rikker, Martine
 
 **Data collection and coding** (Heidi, Fiona) 
-Irene, Carmen, Matt
+Irene, Carmen, Matt, Eleanor
 
 
 **Programming in R or Python** (Adam, Simon)  SUNDAY
