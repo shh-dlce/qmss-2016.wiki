@@ -24,7 +24,7 @@ Anne-Maria, Rikker, Martine
 **Programming in R or Python** (Adam, Simon)  
 
 
-**Pattern detection/Meta-analysis/Div. flavours of regression/Noisy and missing data** (Damian)  
+**Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  
 
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
