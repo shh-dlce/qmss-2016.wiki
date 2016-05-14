@@ -35,10 +35,10 @@ Josh, Carl, Aiyana(Python)
 Irene, Tiago
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
-Francesca, Carmen, Tiago, Aiyana
+Francesca, Carmen, Tiago, Aiyana, Haim
 
 **Neighbor-Net Networks** (Simon)
-Tiago
+Tiago, Haim
 
 **GeoJSON and map visualisation** (Robert)
 Josh, Francesca
