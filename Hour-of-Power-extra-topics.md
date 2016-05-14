@@ -10,7 +10,7 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt
   
 
 **Integrating genetic analyses** (Chiara)  
-  
+ Jayden
 
 **Random forests/Causal graph inference** (Sean)  SUNDAY
 Haim, Carl, Aiyana
@@ -20,7 +20,7 @@ Haim, Irene, Francesca, Matt, Eleanor
 
 
 **Data visualisation** (Fiona, Adam, Simon) 
-Matt, Eleanor
+Matt 
 
 **Editing glottolog data on GitHub** (Robert)  MONDAY
 Anne-Maria, Rikker, Martine
