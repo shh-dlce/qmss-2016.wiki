@@ -30,7 +30,7 @@ Irene, Carmen, Matt
 
 
 **Programming in R or Python** (Adam, Simon)  SUNDAY
-Josh, Carl, Aiyana(Python)
+Josh, Carl, Aiyana(Python), Eleanor
 
 **Pattern detection/Meta-analysis/Regression|classification/Noisy and missing data** (Damian)  SUNDAY
 Irene, Tiago, Jessica, Jayden
