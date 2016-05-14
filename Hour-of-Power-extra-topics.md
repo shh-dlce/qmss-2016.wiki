@@ -39,7 +39,7 @@ Irene, Tiago, Jessica, Jayden, Eleanor
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor
 
 **Neighbor-Net Networks** (Simon)
-Tiago, Haim, Matt, Jayden
+Tiago, Haim, Matt, Jayden, Carl
 
 **GeoJSON and map visualisation** (Robert)
 Josh, Francesca, Matt, Jayden
