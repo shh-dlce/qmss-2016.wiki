@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh  
+Anne-Maria, Josh, Francesca  
 
   
 
@@ -16,7 +16,7 @@ Anne-Maria, Josh
 Haim
 
 **Research questions** (Fiona, Heidi, Simon)  
-Haim, Irene  
+Haim, Irene, Francesca  
 
 
 **Data visualisation** (Fiona, Adam, Simon)  
@@ -35,8 +35,9 @@ Josh
 Irene
 
 **Phylogenetics** (Simon, Fiona, Annemarie)
+Francesca
 
 **Neighbor-Net Networks** (Simon)
 
 **GeoJSON and map visualisation** (Robert)
-Josh
+Josh, Francesca
