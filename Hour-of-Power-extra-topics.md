@@ -4,7 +4,8 @@ If you are interested in any of these please put your name here underneath the t
 
 
 
-**Databases and Database Design** (Simon, Robert)  MONDAY
+**Databases and Database Design** (Simon, Robert)  MONDAY  
+
 Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano
 
   
@@ -37,6 +38,9 @@ Irene, Tiago, Jessica, Jayden, Eleanor, Adriano
 
 **Phylogenetics** (Simon, Fiona, Annemarie) TUESDAY
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano
+
+**Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona) MONDAY  
+
 
 **Neighbor-Net Networks** (Simon)
 Tiago, Haim, Matt, Jayden, Carl, Eleanor
