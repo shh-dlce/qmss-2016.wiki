@@ -24,7 +24,7 @@ Josh, Francesca, Matt, Jayden, Rikker
 **MONDAY**  
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana, Jiří  
+Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří  
 
 **Integrating genetic analyses** (Chiara)    
  Jayden, Jeremy
@@ -36,7 +36,7 @@ Matt, Eleanor, Diana, Jeremy, Rikker
 Anne-Maria, Rikker
 
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
-   Jayden, Francesca
+   Jayden, Francesca, Aiyana
 
 ***  
 **TUESDAY**
