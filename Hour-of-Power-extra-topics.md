@@ -38,7 +38,7 @@ Anne-Maria, Rikker
 17.00  
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
 (This is a mini-lecture so fine for lots of people to come along)  
-Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano, Alexander
+Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano, Alexander, Tiago
 
 17.00  
 **Data visualisation** (Adam, Simon)  
@@ -50,7 +50,7 @@ Diana, Jeremy, Rikker, Ting
 
 17.30  
 **Words tracing historical events / knowledge transmission** (Sean, Russell)  
-Irene, Anne-Maria, Haim, Carl, Rikker
+Irene, Anne-Maria, Haim, Carl, Rikker, Tiago
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
