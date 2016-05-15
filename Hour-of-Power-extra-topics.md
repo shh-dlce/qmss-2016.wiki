@@ -2,22 +2,32 @@ Here are some of the topics the tutors can offer offer in the Hour of Power sess
 If you are interested in any of these please put your name here underneath the topics, and feel free to suggest more topics as well.  
 ***  
 
-**SUNDAY**  
+##SUNDAY  
 
+17.00  
 **Random forests/Causal graph inference** (Sean)   
 Haim, Carl, Aiyana, Jeremy  
 
-**Research questions** (Fiona, Heidi, Simon)   
-Haim, Irene, Francesca, Matt, Eleanor, Diana, Alexander, Jessica, Jiří
+17.00  
+**GeoJSON and map visualisation** (Robert)  
+Josh, Francesca, Matt, Jayden, Rikker  
 
+17.00  
+**Research questions** (Fiona, Heidi, Simon)   
+Irene, Eleanor, Diana, Alexander, Jessica, Jiří
+
+17.30  
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
 
+17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden, Eleanor, Adriano  
+Irene, Tiago, Jessica, Jayden, Adriano  
 
-**GeoJSON and map visualisation** (Robert)  
-Josh, Francesca, Matt, Jayden, Rikker
+17.30  
+**Research questions** (Fiona, Heidi)   
+Haim, Francesca, Matt
+
 
 
 ***
@@ -37,6 +47,10 @@ Anne-Maria, Rikker
 
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
    Jayden, Francesca, Aiyana
+
+17.30  
+**Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
+Irene, Tiago, Jessica, Jayden, Eleanor, Adriano 
 
 ***  
 **TUESDAY**
