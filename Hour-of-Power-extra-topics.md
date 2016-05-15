@@ -67,6 +67,10 @@ Eleanor, Adriano, Aiyana
 **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
 Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker
 
+18.00
+**Converting data into different formats / automatically processing data** (Sean)   
+
+
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie, Simon)  
 Carmen, Jessica, Adriano, Jeremy, Josh, Ting  
