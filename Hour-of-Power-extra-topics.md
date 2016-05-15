@@ -6,7 +6,7 @@ If you are interested in any of these please put your name here underneath the t
 
 17.00  
 **Random forests/Causal graph inference** (Sean)   
-Haim, Carl, Aiyana, Jeremy  
+Haim, Carl, Aiyana, Jeremy, Tiago  
 
 17.00  
 **GeoJSON and map visualisation** (Robert)  
