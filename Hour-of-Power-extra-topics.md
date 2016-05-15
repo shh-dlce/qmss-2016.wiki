@@ -17,7 +17,7 @@ Josh, Carl, Aiyana(Python), Eleanor
 Irene, Tiago, Jessica, Jayden, Eleanor, Adriano  
 
 **GeoJSON and map visualisation** (Robert)  
-Josh, Francesca, Matt, Jayden
+Josh, Francesca, Matt, Jayden, Rikker
 
 
 ***
