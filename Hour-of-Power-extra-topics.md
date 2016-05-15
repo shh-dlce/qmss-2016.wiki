@@ -37,7 +37,8 @@ Anne-Maria, Rikker
 
 17.00  
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
-   Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano
+(This is a mini-lecture so fine for lots of people to come along)  
+Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano
 
 17.00  
 **Data visualisation** (Adam, Simon)  
@@ -48,12 +49,12 @@ Diana, Jeremy, Rikker, Ting
  Jayden, Jeremy, Conor
 
 17.30  
-**Words tracing historical events / knowledge transmission** (Sean)  
+**Words tracing historical events / knowledge transmission** (Sean, Russell)  
 Irene, Anne-Maria, Haim, Carl, Rikker
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Diana, Jiří
+Josh, Carmen, Jessica, Matt, Diana, Jiří 
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
@@ -63,12 +64,12 @@ Eleanor, Adriano, Aiyana
 **TUESDAY**
 
 18.00  
-**Phylogenetic topics** (Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting, Rikker
+**Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
+Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker
 
 18.30  
-**Phylogenetic topics** (Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
+**Phylogenetic topics** (Fiona, Annemarie, Simon)  
+Carmen, Jessica, Adriano, Jeremy, Josh, Ting  
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
@@ -76,4 +77,4 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker
 
 18.30  
 **Databases and Database Design** (Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří, Aiyana
+Anne-Maria, Francesca, Aiyana
