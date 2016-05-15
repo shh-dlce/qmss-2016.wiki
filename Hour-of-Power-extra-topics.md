@@ -38,7 +38,7 @@ Anne-Maria, Rikker
 17.00  
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
 (This is a mini-lecture so fine for lots of people to come along)  
-Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano, Alexander, Tiago
+Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano, Alexander, Tiago, Conor
 
 17.00  
 **Data visualisation** (Adam, Simon)  
