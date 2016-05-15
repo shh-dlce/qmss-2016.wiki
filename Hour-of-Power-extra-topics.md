@@ -13,7 +13,7 @@ Haim, Irene, Francesca, Matt, Eleanor, Diana, Alexander, Jessica, Jiří
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
 
-**Dealing with missing data / Estimation of unobserved events** (Damian)   
+**Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
 Irene, Tiago, Jessica, Jayden, Eleanor, Adriano  
 
 **GeoJSON and map visualisation** (Robert)  
