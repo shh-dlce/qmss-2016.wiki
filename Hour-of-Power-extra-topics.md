@@ -69,7 +69,7 @@ Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker
 
 18.00
 **Converting data into different formats / automatically processing data** (Sean)   
-
+Conor
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie, Simon)  
