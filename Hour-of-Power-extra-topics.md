@@ -27,10 +27,10 @@ Josh, Francesca, Matt, Jayden
 Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana  
 
 **Integrating genetic analyses** (Chiara)    
- Jayden
+ Jayden, Jeremy
 
 **Data visualisation** (Adam, Simon)  
-Matt, Eleanor, Diana  
+Matt, Eleanor, Diana, Jeremy
 
 **Editing glottolog data on GitHub** (Robert)   
 Anne-Maria, Rikker
@@ -45,7 +45,7 @@ Anne-Maria, Rikker
 Irene, Carmen, Matt, Eleanor, Diana
 
 **Phylogenetic topics** (Simon, Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy
 
 **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana
