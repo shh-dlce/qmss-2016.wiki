@@ -26,7 +26,7 @@ Irene, Tiago, Jessica, Jayden
 
 17.30  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
-Haim, Francesca, Matt, Ting
+Haim, Francesca, Matt, Ting, Carmen
 
 ***
 ##MONDAY  
