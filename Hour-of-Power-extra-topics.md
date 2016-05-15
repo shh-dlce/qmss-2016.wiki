@@ -14,7 +14,7 @@ Josh, Francesca, Matt, Jayden, Rikker, Ting
 
 17.00  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi, Simon)   
-Irene, Eleanor, Diana, Alexander, Jessica, Jiří, Conor
+Irene, Eleanor, Diana, Alexander, Jessica, Jiří
 
 17.30  
 **Programming in R or Python** (Adam, Simon)   
@@ -26,7 +26,7 @@ Irene, Tiago, Jessica, Jayden
 
 17.30  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
-Haim, Francesca, Matt, Ting, Carmen, Jeremy
+Haim, Francesca, Matt, Ting, Carmen, Jeremy, Rikker
 
 ***
 ##MONDAY  
