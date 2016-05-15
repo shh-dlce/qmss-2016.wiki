@@ -64,7 +64,7 @@ Eleanor, Adriano, Aiyana
 
 18.00  
 **Phylogenetic topics** (Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting, Rikker
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie)  
@@ -72,7 +72,7 @@ Francesca, Carmen, Tiago, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, A
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
-Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
+Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker
 
 18.30  
 **Databases and Database Design** (Robert)  
