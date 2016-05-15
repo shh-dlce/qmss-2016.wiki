@@ -22,7 +22,7 @@ Josh, Carl, Aiyana(Python), Eleanor
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden, Adriano  
+Irene, Tiago, Jessica, Jayden  
 
 17.30  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
@@ -37,7 +37,7 @@ Anne-Maria, Rikker
 
 17.00  
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
-   Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt
+   Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano
 
 17.00  
 **Data visualisation** (Adam, Simon)  
