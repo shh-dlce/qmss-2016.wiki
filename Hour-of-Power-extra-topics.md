@@ -10,7 +10,7 @@ Haim, Carl, Aiyana, Jeremy, Tiago
 
 17.00  
 **GeoJSON and map visualisation** (Robert)  
-Josh, Francesca, Matt, Jayden, Rikker, Ting  
+Josh, Francesca, Matt, Jayden, Rikker, Ting, Carmen  
 
 17.00  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi, Simon)   
