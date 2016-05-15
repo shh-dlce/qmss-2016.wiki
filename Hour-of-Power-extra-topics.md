@@ -30,7 +30,7 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana, Jiř
  Jayden, Jeremy
 
 **Data visualisation** (Adam, Simon)  
-Matt, Eleanor, Diana, Jeremy
+Matt, Eleanor, Diana, Jeremy, Rikker
 
 **Editing glottolog data on GitHub** (Robert)   
 Anne-Maria, Rikker
