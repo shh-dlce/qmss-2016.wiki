@@ -77,4 +77,4 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker
 
 18.30  
 **Databases and Database Design** (Robert)  
-Anne-Maria, Francesca, Aiyana
+Anne-Maria, Francesca, Aiyana, Alexander
