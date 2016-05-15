@@ -49,7 +49,7 @@ Matt, Eleanor, Diana, Jeremy, Rikker, Ting
 
 17.30  
 **Words tracing historical events / knowledge transmission** (Sean)  
-Irene, Anne-Maria   
+Irene, Anne-Maria, Haim
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
