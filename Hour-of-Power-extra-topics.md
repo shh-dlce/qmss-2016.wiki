@@ -68,7 +68,7 @@ Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy,
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
+Francesca, Tiago, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
