@@ -8,7 +8,7 @@ If you are interested in any of these please put your name here underneath the t
 Haim, Carl, Aiyana  
 
 **Research questions** (Fiona, Heidi, Simon)   
-Haim, Irene, Francesca, Matt, Eleanor  
+Haim, Irene, Francesca, Matt, Eleanor, Diana  
 
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
@@ -24,13 +24,13 @@ Josh, Francesca, Matt, Jayden
 **MONDAY**  
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano  
+Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana  
 
 **Integrating genetic analyses** (Chiara)    
  Jayden
 
 **Data visualisation** (Adam, Simon)  
-Matt, Eleanor  
+Matt, Eleanor, Diana  
 
 **Editing glottolog data on GitHub** (Robert)   
 Anne-Maria, Rikker, Martine
@@ -42,12 +42,12 @@ Anne-Maria, Rikker, Martine
 **TUESDAY**
 
 **Data collection and coding** (Heidi, Fiona)  
-Irene, Carmen, Matt, Eleanor
+Irene, Carmen, Matt, Eleanor, Diana
 
 **Phylogenetic topics** (Simon, Fiona, Annemarie)  
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano
 
 **Neighbor-Net Networks** (Simon)  
-Tiago, Haim, Matt, Jayden, Carl, Eleanor
+Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana
 
 
