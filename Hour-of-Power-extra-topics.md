@@ -45,7 +45,7 @@ Anne-Maria, Rikker
 Irene, Carmen, Matt, Eleanor, Diana
 
 **Phylogenetic topics** (Simon, Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh
 
 **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana
