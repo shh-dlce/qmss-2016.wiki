@@ -22,7 +22,7 @@ Josh, Carl, Aiyana(Python), Eleanor
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden  
+Irene, Tiago, Jessica, Jayden, Adriano  
 
 17.30  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
