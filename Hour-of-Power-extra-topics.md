@@ -45,7 +45,7 @@ Diana, Jeremy, Rikker, Ting
 
 17.30  
 **Integrating genetic analyses** (Chiara)    
- Jayden, Jeremy  
+ Jayden, Jeremy, Conor
 
 17.30  
 **Words tracing historical events / knowledge transmission** (Sean)  
