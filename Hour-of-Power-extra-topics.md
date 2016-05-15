@@ -36,7 +36,7 @@ Matt, Eleanor, Diana, Jeremy
 Anne-Maria, Rikker
 
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
-   Jayden
+   Jayden, Francesca
 
 ***  
 **TUESDAY**
