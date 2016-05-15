@@ -5,7 +5,7 @@ If you are interested in any of these please put your name here underneath the t
 **SUNDAY**  
 
 **Random forests/Causal graph inference** (Sean)   
-Haim, Carl, Aiyana  
+Haim, Carl, Aiyana, Jeremy  
 
 **Research questions** (Fiona, Heidi, Simon)   
 Haim, Irene, Francesca, Matt, Eleanor, Diana  
@@ -33,7 +33,7 @@ Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana
 Matt, Eleanor, Diana  
 
 **Editing glottolog data on GitHub** (Robert)   
-Anne-Maria, Rikker, Martine
+Anne-Maria, Rikker
 
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
    Jayden
