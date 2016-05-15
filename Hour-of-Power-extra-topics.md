@@ -41,7 +41,7 @@ Anne-Maria, Rikker
 
 17.00  
 **Data visualisation** (Adam, Simon)  
-Matt, Diana, Jeremy, Rikker, Ting
+Diana, Jeremy, Rikker, Ting
 
 17.30  
 **Integrating genetic analyses** (Chiara)    
