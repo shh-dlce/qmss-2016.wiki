@@ -22,14 +22,14 @@ Josh, Carl, Aiyana(Python), Eleanor
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden, Adriano  
+Irene, Tiago, Jessica, Jayden  
 
 17.30  
 **Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
 Haim, Francesca, Matt, Ting
 
 ***
-##MONDAY**  
+##MONDAY  
 
 17.00  
 **Editing glottolog data on GitHub** (Robert)   
@@ -48,33 +48,32 @@ Matt, Eleanor, Diana, Jeremy, Rikker, Ting
  Jayden, Jeremy  
 
 17.30  
-**Words tracing historical events / knowledge transmission** (Sean)
+**Words tracing historical events / knowledge transmission** (Sean)  
 Irene, Anne-Maria   
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří  
-
+Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Diana, Jiří  
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden, Eleanor, Adriano 
+Eleanor, Adriano 
 
 ***  
 **TUESDAY**
 
-**Data collection and coding** (Heidi, Fiona)  
-Irene, Carmen, Matt, Eleanor, Diana, Ting
-
+18.00  
 **Phylogenetic topics** (Fiona, Annemarie)  
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting
 
+18.30  
 **Phylogenetic topics** (Fiona, Annemarie)  
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
 
+18.30  
 **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
 
-17.30  
+18.30  
 **Databases and Database Design** (Robert)  
 Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří  
