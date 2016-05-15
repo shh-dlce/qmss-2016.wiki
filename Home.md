@@ -11,6 +11,12 @@ We will post news or announcements on this page below.
   
 ***  
 
+**Tutor Presentation slides**  
+  
+Tutors will make their presentations available in pdf form on the GitHub site during the QMSS.  
+  
+***  
+
 **Feedback**  
 
 Please give us [Feedback for Day 1](http://goo.gl/forms/Y42pE1tlfa)
