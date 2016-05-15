@@ -8,7 +8,7 @@ If you are interested in any of these please put your name here underneath the t
 Haim, Carl, Aiyana, Jeremy  
 
 **Research questions** (Fiona, Heidi, Simon)   
-Haim, Irene, Francesca, Matt, Eleanor, Diana, Alexander, Jessica  
+Haim, Irene, Francesca, Matt, Eleanor, Diana, Alexander, Jessica, Jiří
 
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
@@ -24,7 +24,7 @@ Josh, Francesca, Matt, Jayden
 **MONDAY**  
 
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana  
+Anne-Maria, Josh, Francesca, Carmen, Aiyana, Jessica, Matt, Adriano, Diana, Jiří  
 
 **Integrating genetic analyses** (Chiara)    
  Jayden, Jeremy
@@ -48,7 +48,7 @@ Irene, Carmen, Matt, Eleanor, Diana
 Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh
 
 **Neighbor-Net Networks** (Simon)  
-Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana
+Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
 
 
 ### Suggested topic ###
