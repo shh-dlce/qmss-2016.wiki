@@ -36,7 +36,7 @@ Matt, Eleanor, Diana, Jeremy, Rikker
 Anne-Maria, Rikker
 
 **Beginners (or non-mathematicians) Bayes for Phylogeny** (Fiona)  
-   Jayden, Francesca, Adriano
+   Jayden, Francesca
 
 ***  
 **TUESDAY**
@@ -45,7 +45,7 @@ Anne-Maria, Rikker
 Irene, Carmen, Matt, Eleanor, Diana
 
 **Phylogenetic topics** (Simon, Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria
 
 **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
@@ -57,4 +57,4 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
 Jiří
 
 **Words tracing historical events / knowledge transmission** (Sean)
-Irene, Anne
+Irene, Anne-Maria
