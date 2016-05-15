@@ -45,7 +45,7 @@ Anne-Maria, Rikker
 Irene, Carmen, Matt, Eleanor, Diana
 
 **Phylogenetic topics** (Simon, Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh
+Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne
 
 **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
@@ -57,4 +57,4 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
 Jiří
 
 **Words tracing historical events / knowledge transmission** (Sean)
-Irene
+Irene, Anne
