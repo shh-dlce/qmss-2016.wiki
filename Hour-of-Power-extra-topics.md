@@ -53,11 +53,11 @@ Irene, Anne-Maria
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Diana, Jiří  
+Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Diana, Jiří
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Eleanor, Adriano 
+Eleanor, Adriano, Aiyana
 
 ***  
 **TUESDAY**
@@ -68,7 +68,7 @@ Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy,
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie)  
-Francesca, Carmen, Tiago, Aiyana, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
+Francesca, Carmen, Tiago, Haim, Jessica, Matt, Eleanor, Adriano, Jeremy, Josh, Anne-Maria, Ting  
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
@@ -76,4 +76,4 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří
 
 18.30  
 **Databases and Database Design** (Robert)  
-Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří  
+Anne-Maria, Josh, Francesca, Carmen, Jessica, Matt, Adriano, Diana, Jiří, Aiyana
