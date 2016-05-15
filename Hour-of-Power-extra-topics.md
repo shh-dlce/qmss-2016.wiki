@@ -8,7 +8,7 @@ If you are interested in any of these please put your name here underneath the t
 Haim, Carl, Aiyana, Jeremy  
 
 **Research questions** (Fiona, Heidi, Simon)   
-Haim, Irene, Francesca, Matt, Eleanor, Diana  
+Haim, Irene, Francesca, Matt, Eleanor, Diana, Alexander  
 
 **Programming in R or Python** (Adam, Simon)   
 Josh, Carl, Aiyana(Python), Eleanor
