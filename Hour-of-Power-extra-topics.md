@@ -51,7 +51,7 @@ Conor
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie, Simon)  
-Carmen, Adriano, Jeremy, Josh, Ting  
+Carmen, Adriano, Jeremy, Josh, Ting, Alexander  
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
