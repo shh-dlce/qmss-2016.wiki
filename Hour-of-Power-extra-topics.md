@@ -14,7 +14,7 @@ Anne-Maria, Rikker
 Jayden, Francesca, Aiyana, Carmen, Eleanor, Carl, Matt, Adriano, Alexander, Tiago, Conor
 
 17.00  
-**Data visualisation** (Adam, Simon)  
+**Data visualisation** (Adam, Simon, Heidi)  
 Diana, Jeremy, Rikker, Ting
 
 17.30  
