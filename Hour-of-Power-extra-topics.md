@@ -31,7 +31,7 @@ Josh, Carmen, Jessica, Matt, Diana, Jiří
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Eleanor, Adriano, Aiyana
+Eleanor, Adriano, Aiyana, Ting
 
 ***  
 **TUESDAY**
