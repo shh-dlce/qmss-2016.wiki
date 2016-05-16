@@ -36,6 +36,10 @@ Eleanor, Adriano, Aiyana, Ting, Jessica
 ***  
 **TUESDAY**
 
+18.00
+**Multilevel regression clinic** (Heidi, Damian)
+
+
 18.00  
 **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
 Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker, Jessica
