@@ -11,6 +11,10 @@ We will post news or announcements on this page below.
   
 ***  
 
+**Download Mesquite**  
+Go [here](https://github.com/shh-dlce/qmss-2016/tree/master/PCM_discrete) for instructions
+  
+***  
 **Tutor Presentation slides**  
   
 Tutors will make their presentations available in pdf form on the GitHub site during the QMSS.  
