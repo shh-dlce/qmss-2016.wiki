@@ -27,18 +27,18 @@ Irene, Anne-Maria, Haim, Carl, Rikker, Tiago
 
 17.30  
 **Databases and Database Design** (Simon, Robert)  
-Josh, Carmen, Jessica, Matt, Diana, Jiří 
+Josh, Carmen, Matt, Diana, Jiří 
 
 17.30  
 **Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Eleanor, Adriano, Aiyana, Ting
+Eleanor, Adriano, Aiyana, Ting, Jessica
 
 ***  
 **TUESDAY**
 
 18.00  
 **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
-Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker
+Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker, Jessica
 
 18.00
 **Converting data into different formats / automatically processing data** (Sean)   
@@ -46,7 +46,7 @@ Conor
 
 18.30  
 **Phylogenetic topics** (Fiona, Annemarie, Simon)  
-Carmen, Jessica, Adriano, Jeremy, Josh, Ting  
+Carmen, Adriano, Jeremy, Josh, Ting  
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
@@ -54,7 +54,7 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker, Conor
 
 18.30  
 **Databases and Database Design** (Robert)  
-Anne-Maria, Francesca, Aiyana, Alexander  
+Anne-Maria, Francesca, Aiyana, Alexander, Jessica  
 
 ###
 
