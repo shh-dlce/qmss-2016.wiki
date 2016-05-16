@@ -50,7 +50,7 @@ Carmen, Jessica, Adriano, Jeremy, Josh, Ting
 
 18.30  
 **Neighbor-Net Networks** (Simon)  
-Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker
+Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker, Conor
 
 18.30  
 **Databases and Database Design** (Robert)  
