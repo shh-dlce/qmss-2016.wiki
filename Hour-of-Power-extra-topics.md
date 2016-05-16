@@ -2,32 +2,6 @@ Here are some of the topics the tutors can offer offer in the Hour of Power sess
 If you are interested in any of these please put your name here underneath the topics, and feel free to suggest more topics as well.  
 ***  
 
-##SUNDAY  
-
-17.00  
-**Random forests/Causal graph inference** (Sean)   
-Haim, Carl, Aiyana, Jeremy, Tiago  
-
-17.00  
-**GeoJSON and map visualisation** (Robert)  
-Josh, Francesca, Matt, Jayden, Rikker, Ting, Carmen  
-
-17.00  
-**Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi, Simon)   
-Irene, Eleanor, Diana, Alexander, Jessica, Jiří
-
-17.30  
-**Programming in R or Python** (Adam, Simon)   
-Josh, Carl, Aiyana(Python), Eleanor
-
-17.30  
-**Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
-Irene, Tiago, Jessica, Jayden  
-
-17.30  
-**Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
-Haim, Francesca, Matt, Ting, Carmen, Jeremy, Rikker
-
 ***
 ##MONDAY  
 
@@ -81,4 +55,33 @@ Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker
 
 18.30  
 **Databases and Database Design** (Robert)  
-Anne-Maria, Francesca, Aiyana, Alexander
+Anne-Maria, Francesca, Aiyana, Alexander  
+
+###
+
+##SUNDAY  
+
+17.00  
+**Random forests/Causal graph inference** (Sean)   
+Haim, Carl, Aiyana, Jeremy, Tiago  
+
+17.00  
+**GeoJSON and map visualisation** (Robert)  
+Josh, Francesca, Matt, Jayden, Rikker, Ting, Carmen  
+
+17.00  
+**Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi, Simon)   
+Irene, Eleanor, Diana, Alexander, Jessica, Jiří
+
+17.30  
+**Programming in R or Python** (Adam, Simon)   
+Josh, Carl, Aiyana(Python), Eleanor
+
+17.30  
+**Dealing with missing data / Estimation of unobserved events / Pattern detection** (Damian)   
+Irene, Tiago, Jessica, Jayden  
+
+17.30  
+**Asking and conceptualising research questions in cultural and linguistic evolution** (Fiona, Heidi)   
+Haim, Francesca, Matt, Ting, Carmen, Jeremy, Rikker
+
