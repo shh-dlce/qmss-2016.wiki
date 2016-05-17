@@ -1,7 +1,7 @@
 ### Running Order
 
 1 Alexander  
-2 Anne-Maria  
+2 Aiyana    
 3 Diana  
 4 Jessica  
 5 Francesca  
@@ -18,7 +18,7 @@
 16 Irene  
 17 Ting  
 18 Carl  
-19 Aiyana  
+19 Anne-Maria  
 20 Rikker
 
 ***
