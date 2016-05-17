@@ -39,7 +39,7 @@ Eleanor, Adriano, Aiyana, Ting, Jessica
 18.00
 
 **Multilevel regression clinic** (Heidi, Damian)
-Irene
+Irene, Ting
 
 18.00  
 **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
