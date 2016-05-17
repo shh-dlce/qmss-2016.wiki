@@ -3,9 +3,7 @@ If you are interested in any of these please put your name here underneath the t
 
 # TUESDAY
 
-18.00
-
-**Multilevel regression clinic** (Heidi, Damian)
+18.00: **Multilevel regression clinic** (Heidi, Damian)
 Irene, Ting
 
 18.00: **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
