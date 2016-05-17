@@ -8,24 +8,19 @@ If you are interested in any of these please put your name here underneath the t
 **Multilevel regression clinic** (Heidi, Damian)
 Irene, Ting
 
-18.00  
-**Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
+18.00: **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
 Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker, Jessica
 
-18.00
-**Converting data into different formats / automatically processing data** (Sean)   
+18.00: **Converting data into different formats / automatically processing data** (Sean)   
 Conor
 
-18.30  
-**Phylogenetic topics** (Fiona, Annemarie, Simon)  
+18.30: **Phylogenetic topics** (Fiona, Annemarie, Simon)  
 Carmen, Adriano, Jeremy, Josh, Ting, Alexander  
 
-18.30  
-**Neighbor-Net Networks** (Simon)  
+18.30: **Neighbor-Net Networks** (Simon)  
 Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker, Conor
 
-18.30  
-**Databases and Database Design** (Robert)  
+18.30: **Databases and Database Design** (Robert)  
 Anne-Maria, Francesca, Aiyana, Jessica  
 
 ***
