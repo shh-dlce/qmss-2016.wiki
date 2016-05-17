@@ -4,22 +4,22 @@ If you are interested in any of these please put your name here underneath the t
 # TUESDAY
 
 18.00: **Multilevel regression clinic** (Heidi, Damian)
-Irene, Ting
+* Irene, Ting
 
 18.00: **Phylogenetic topics** (Fiona, Annemarie, Russell, Simon)   
-Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker, Jessica
+* Francesca, Tiago, Aiyana, Anne-Maria, Haim, Matt, Eleanor, Rikker, Jessica
 
 18.00: **Converting data into different formats / automatically processing data** (Sean)   
-Conor
+* Conor
 
 18.30: **Phylogenetic topics** (Fiona, Annemarie, Simon)  
-Carmen, Adriano, Jeremy, Josh, Ting, Alexander  
+* Carmen, Adriano, Jeremy, Josh, Ting, Alexander  
 
 18.30: **Neighbor-Net Networks** (Simon)  
-Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker, Conor
+* Tiago, Haim, Matt, Jayden, Carl, Eleanor, Diana, Jiří, Rikker, Conor
 
 18.30: **Databases and Database Design** (Robert)  
-Anne-Maria, Francesca, Aiyana, Jessica  
+* Anne-Maria, Francesca, Aiyana, Jessica  
 
 ***
 
