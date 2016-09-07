@@ -1,6 +1,6 @@
 **Welcome to the qmss-2016 wiki!**  
 
-This will be a working hub for the Spring School.   
+This will be a working hub for the Spring School and Masterclass.   
 
 You can easily edit a page if you want to add your name or comments to something. Click the Edit button on the top right. Then, note the instructions on how to use markdown text above to create line breaks, emphasise text, or create links.  
 
