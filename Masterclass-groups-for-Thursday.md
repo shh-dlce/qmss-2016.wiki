@@ -8,7 +8,7 @@
 | SESSION TWO | Databases/SQL | Phylogenies | PCM      | Causal   | Networks |
 |-------------|---------------|-------------|----------|----------|----------|
 |             | Abi           | Manuel      | Cara     | Aymeric  | Aymeric  |
-|             | Todd          | Hedvig      | Cristina | Ezequiel | Ezequiel |
+|             | Todd          | Hedvig      | Cristina | Ezequiel |          |
 |             |               | Hannah      | Trudie   | Hedvig   | Erik     |
 |             |               | Ricky       | Raven    |          | Joseph   |  
   
